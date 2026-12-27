@@ -1,0 +1,34 @@
+# Environment & secrets
+.env
+.env.*
+*.env
+*.pem
+*.key
+*.jks
+*.keystore
+google-services.json
+local.properties
+
+# Gradle & Kotlin caches / build outputs
+.gradle/
+.kotlin/
+build/
+app/build/
+*.apk
+*.aab
+build.log
+*.log
+
+# Rust & native build outputs
+rust-core/target/
+rust-dbg-helper/target/
+app/src/main/jniLibs/
+
+# Local analysis databases & caches
+*.ridb
+
+# IDE & OS files
+.idea/
+*.iml
+.DS_Store
+Thumbs.db

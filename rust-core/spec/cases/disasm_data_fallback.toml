@@ -1,0 +1,4 @@
+bin.name = "ida-rs-core"
+args = ["disasm", "pattern_sample.bin", "--arch", "arm64", "--base", "0x0", "--count", "3"]
+status.code = 0
+fs.sandbox = true

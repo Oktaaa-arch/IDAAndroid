@@ -1,0 +1,47 @@
+{
+  "func_addr": 4096,
+  "func_name": "_start",
+  "arch": "arm64",
+  "fidelity": "full-ir-lift",
+  "signature": "int64_t _start(int64_t x0, int64_t x1, int64_t x2, int64_t x3)",
+  "code": "// Function: _start @ 0x1000 [arm64 | full-ir-lift]\nint64_t _start(int64_t x0, int64_t x1, int64_t x2, int64_t x3) {\n    [sp, #-0x10]! = { x29, x30 };\n    x0 = 0x2a;\n    { x29, x30 } = [sp], #0x10;\n    return x0;\n}",
+  "lines": [
+    {
+      "line_no": 1,
+      "text": "// Function: _start @ 0x1000 [arm64 | full-ir-lift]",
+      "addr": 4096
+    },
+    {
+      "line_no": 2,
+      "text": "int64_t _start(int64_t x0, int64_t x1, int64_t x2, int64_t x3) {",
+      "addr": 4096
+    },
+    {
+      "line_no": 3,
+      "text": "    [sp, #-0x10]! = { x29, x30 };",
+      "addr": 4096
+    },
+    {
+      "line_no": 4,
+      "text": "    x0 = 0x2a;",
+      "addr": 4100
+    },
+    {
+      "line_no": 5,
+      "text": "    { x29, x30 } = [sp], #0x10;",
+      "addr": 4104
+    },
+    {
+      "line_no": 6,
+      "text": "    return x0;",
+      "addr": 4108
+    },
+    {
+      "line_no": 7,
+      "text": "}",
+      "addr": null
+    }
+  ],
+  "locals": [],
+  "warnings": []
+}

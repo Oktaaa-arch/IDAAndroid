@@ -1,0 +1,4 @@
+bin.name = "ida-rs-core"
+args = ["--version"]
+status.code = 0
+fs.sandbox = true

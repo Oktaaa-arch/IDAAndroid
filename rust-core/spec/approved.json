@@ -1,0 +1,29 @@
+{
+  "schema": "rust-anything/spec-approved@1",
+  "cases": {
+    "decompile_arm64": {
+      "hash": "c00c1c9925029e66fba63a0a06a5bd8ddd556d4546e149d3b2ac4b034cc0ca1c",
+      "at": "2026-12-27T21:43:58Z"
+    },
+    "disasm_arm64": {
+      "hash": "2a529712d0d10fd5dcdd77cfe8ff216cba31fc7ed5e0e3c4643e3dded6a153c3",
+      "at": "2026-12-27T23:02:42Z"
+    },
+    "disasm_data_fallback": {
+      "hash": "f6980159f8f9a5be1b3846d11c2bbf4e0a675394599399deb49942d26ce13860",
+      "at": "2026-12-27T23:02:42Z"
+    },
+    "missing_file": {
+      "hash": "34253781c00641f43596c405a0f30e4e9e99454bbe0c0d3e5278fe2c0a8ac780",
+      "at": "2026-12-27T21:43:58Z"
+    },
+    "search_aob": {
+      "hash": "3c29de33e205de84b8c7e6035a763e378a6206002b65aef520b9b41376da8a87",
+      "at": "2026-12-27T21:43:58Z"
+    },
+    "version": {
+      "hash": "ae18ee368517f252e3002d857c67c4873b5bca628a0a1fd08f4ca5dac1dfd17a",
+      "at": "2026-12-27T21:43:58Z"
+    }
+  }
+}

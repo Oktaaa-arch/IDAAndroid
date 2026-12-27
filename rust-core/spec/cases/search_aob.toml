@@ -1,0 +1,4 @@
+bin.name = "ida-rs-core"
+args = ["search", "pattern_sample.bin", "--mode", "aob", "--query", "7F ?? 4C 46"]
+status.code = 0
+fs.sandbox = true
